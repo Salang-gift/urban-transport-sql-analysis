@@ -93,17 +93,3 @@ Multi-table `INNER JOIN`s · `GROUP BY` and `HAVING` · conditional aggregation 
 ```
 
 ---
-
-## 🚀 How to Run
-
-1. Install MySQL 8.0 and MySQL Workbench.
-2. Run `schema.sql` to create the tables.
-3. Load the seven source CSV files in this order: riders, drivers, pricing zones, vehicles, trip headers, then fare breakdown and reviews. *(The data files are not included in this repo.)*
-4. Run `queries/q03_best_hours_days_and_zones_for_driver.sql` **first**, because it creates the views that questions 4, 5 and 6 use.
-5. Run any other query file on its own.
-
----
-
-## ⚠️ Limitations
-
-- The data is a 13-month snapshot, so
