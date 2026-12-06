@@ -2,6 +2,7 @@
 
 <h3 align="center">MySQL database and SQL analysis of 50,000 Uber/Bolt trips across 7 South African cities</h3>
 
+<p align="center"><i>group project (KodeX), North-West University</i></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/MYSQL%208.0-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
